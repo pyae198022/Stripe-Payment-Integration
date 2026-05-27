@@ -107,12 +107,3 @@ payment-api/
 - Standard Spring Boot layout under `src/main/java`
 - `HELP.md` included with references
 
-Contributing
-- Fork the repo, create a feature branch, and open a pull request.
-- Run frontend and backend tests before submitting.
-
-License
-- This project is provided as-is. Add a LICENSE file if you plan to publish.
-
-Contact
-- For questions about this repository, open an issue or contact the maintainer.
